@@ -419,7 +419,7 @@ Read only the relevant references:
 - `references/workbook-layouts.md`
 - `references/quality-and-validation.md`
 
-The v5 workbook under `../../templates/` is a reference artifact, not a universal template. Reuse patterns selectively.
+The v5 workbook under `templates/` is a reference artifact, not a universal template. Reuse patterns selectively.
 
 ## Source and attribution
 
