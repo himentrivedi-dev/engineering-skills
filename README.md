@@ -7,6 +7,7 @@ A central library of reusable engineering skills, maintained independently from 
 | Skill | Purpose |
 |---|---|
 | [xlsx-processing](skills/xlsx-processing/SKILL.md) | Excel processing, workbook engineering, reporting, design and validation |
+| [pr-context-retriever](skills/pr-context-retriever/SKILL.md) | Read-only, advisory PR context retrieval and verification with provenance-tagged evidence |
 
 ## Using this repository
 
